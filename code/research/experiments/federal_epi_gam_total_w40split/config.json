@@ -1,0 +1,60 @@
+{
+  "experiment_id": "federal_epi_gam_total_w40split",
+  "dataset": {
+    "path": "data/final/federal_districts_weekly_epi.csv",
+    "target_column": "incidence_per_100k",
+    "syndrome": "ARI",
+    "age_groups": [
+      "total"
+    ]
+  },
+  "task": {
+    "mode": "forecast",
+    "horizons": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "split": {
+    "train_end": "2018-10-01",
+    "eval_start": "2018-10-08",
+    "eval_end": "2019-12-31"
+  },
+  "features": {
+    "lag": {
+      "enabled": true,
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        26,
+        52
+      ],
+      "rolling_windows": [
+        4,
+        8
+      ],
+      "include_growth": true
+    },
+    "calendar": {
+      "enabled": true
+    },
+    "aggregate": {
+      "enabled": true
+    }
+  },
+  "model": {
+    "name": "gam",
+    "alpha": 1.0,
+    "n_knots": 6,
+    "degree": 3,
+    "include_bias": false
+  },
+  "config_path": "/home/user/projects/forecast-ari/code/configs/experiments/federal_epi/federal_epi_gam_total_w40split/config.json",
+  "readme_source_path": "/home/user/projects/forecast-ari/code/configs/experiments/federal_epi/federal_epi_gam_total_w40split/README.md"
+}

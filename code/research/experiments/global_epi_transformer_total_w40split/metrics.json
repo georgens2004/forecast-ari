@@ -1,0 +1,46 @@
+{
+  "overall": {
+    "rows": 189,
+    "mae": 151.24564411639702,
+    "rmse": 177.45349295718086,
+    "bias": 34.49172301437495,
+    "relative_mae_vs_baseline": 1.0685975406014863
+  },
+  "by_horizon": {
+    "1": {
+      "rows": 50,
+      "mae": 115.31177264894256,
+      "rmse": 136.40169914002956,
+      "bias": 33.80893163092936,
+      "relative_mae_vs_baseline": 1.2965758368106863
+    },
+    "2": {
+      "rows": 49,
+      "mae": 143.44178086532722,
+      "rmse": 165.38142252830593,
+      "bias": 32.00804832289239,
+      "relative_mae_vs_baseline": 1.21174556217044
+    },
+    "4": {
+      "rows": 47,
+      "mae": 172.9868450456048,
+      "rmse": 199.14744883284789,
+      "bias": 32.5431850605399,
+      "relative_mae_vs_baseline": 1.084945357126063
+    },
+    "8": {
+      "rows": 43,
+      "mae": 178.1583517676151,
+      "rmse": 205.5669506555452,
+      "bias": 40.24569773263474,
+      "relative_mae_vs_baseline": 0.8503143382926103
+    }
+  },
+  "plot_files": [
+    "forecast_h1_summary.png",
+    "forecast_h2_summary.png",
+    "forecast_h4_summary.png",
+    "forecast_h8_summary.png",
+    "series_01_40f937c6f7_trajectories.png"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "experiment_id": "global_epi_ridge_lag_calendar_age_7_14_w40split",
+  "dataset": {
+    "path": "data/final/global_weekly_epi.csv",
+    "target_column": "incidence_per_100k",
+    "syndrome": "ARI",
+    "age_groups": [
+      "7-14"
+    ]
+  },
+  "task": {
+    "mode": "forecast",
+    "horizons": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "split": {
+    "train_end": "2018-10-01",
+    "eval_start": "2018-10-08",
+    "eval_end": "2019-12-31"
+  },
+  "features": {
+    "lag": {
+      "enabled": true,
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        26,
+        52
+      ],
+      "rolling_windows": [
+        4,
+        8
+      ],
+      "include_growth": true
+    },
+    "calendar": {
+      "enabled": true
+    }
+  },
+  "model": {
+    "name": "ridge",
+    "alpha": 1.0
+  },
+  "config_path": "/home/user/projects/forecast-ari/code/configs/experiments/global_epi/global_epi_ridge_lag_calendar_age_7_14_w40split/config.json",
+  "readme_source_path": "/home/user/projects/forecast-ari/code/configs/experiments/global_epi/global_epi_ridge_lag_calendar_age_7_14_w40split/README.md"
+}

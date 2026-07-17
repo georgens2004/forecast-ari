@@ -1,0 +1,80 @@
+{
+  "experiment_id": "federal_weather_catboost_pressure_family_total_w40split",
+  "dataset": {
+    "path": "data/final/federal_districts_weekly_weather_epi.csv",
+    "target_column": "incidence_per_100k",
+    "syndrome": "ARI",
+    "age_groups": [
+      "total"
+    ]
+  },
+  "task": {
+    "mode": "forecast",
+    "horizons": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "split": {
+    "train_end": "2018-10-01",
+    "eval_start": "2018-10-08",
+    "eval_end": "2019-12-31"
+  },
+  "features": {
+    "lag": {
+      "enabled": true,
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        26,
+        52
+      ],
+      "rolling_windows": [
+        4,
+        8
+      ],
+      "include_growth": true
+    },
+    "calendar": {
+      "enabled": true
+    },
+    "aggregate": {
+      "enabled": true
+    },
+    "weather": {
+      "enabled": true,
+      "columns": [
+        "air_pressure",
+        "min_week_pressure",
+        "max_week_pressure",
+        "std_week_pressure",
+        "pressure_weekly_range"
+      ],
+      "lags": [
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "model": {
+    "name": "catboost",
+    "iterations": 600,
+    "depth": 7,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3.0,
+    "loss_function": "RMSE",
+    "random_seed": 42,
+    "verbose": false,
+    "thread_count": -1,
+    "task_type": "CPU"
+  },
+  "config_path": "/home/user/projects/forecast-ari/code/configs/experiments/federal_weather_epi/federal_weather_catboost_pressure_family_total_w40split/config.json",
+  "readme_source_path": "/home/user/projects/forecast-ari/code/configs/experiments/federal_weather_epi/federal_weather_catboost_pressure_family_total_w40split/README.md"
+}

@@ -1,0 +1,248 @@
+{
+  "experiment_id": "federal_weather_ridge_all_weather_total_w40split",
+  "top_features_overall": [
+    {
+      "horizon": 1,
+      "feature": "week_of_year",
+      "family": "calendar",
+      "importance_mean": 258.9609366865702,
+      "importance_std": 6.163856012223189
+    },
+    {
+      "horizon": 1,
+      "feature": "month",
+      "family": "calendar",
+      "importance_mean": 174.80163707718106,
+      "importance_std": 4.923508934506375
+    },
+    {
+      "horizon": 1,
+      "feature": "national_target",
+      "family": "aggregate",
+      "importance_mean": 111.38866333828523,
+      "importance_std": 3.786638876739492
+    },
+    {
+      "horizon": 1,
+      "feature": "share_of_national_target",
+      "family": "aggregate",
+      "importance_mean": 61.70026399103932,
+      "importance_std": 3.489849521950289
+    },
+    {
+      "horizon": 1,
+      "feature": "week_sin",
+      "family": "calendar",
+      "importance_mean": 35.79247336320914,
+      "importance_std": 1.867326872461391
+    },
+    {
+      "horizon": 1,
+      "feature": "avg_week_temperature_lag_2",
+      "family": "weather",
+      "importance_mean": 34.06012257640904,
+      "importance_std": 1.4096920134263884
+    },
+    {
+      "horizon": 1,
+      "feature": "incidence_per_100k_lag_1",
+      "family": "lag",
+      "importance_mean": 20.865721317621716,
+      "importance_std": 1.4521697030045144
+    },
+    {
+      "horizon": 1,
+      "feature": "incidence_per_100k_lag_4",
+      "family": "lag",
+      "importance_mean": 19.47421588260055,
+      "importance_std": 2.1668567570717303
+    },
+    {
+      "horizon": 1,
+      "feature": "incidence_per_100k_roll_mean_4",
+      "family": "lag",
+      "importance_mean": 15.864203508987128,
+      "importance_std": 2.2038393744714466
+    },
+    {
+      "horizon": 1,
+      "feature": "max_week_temperature_lag_2",
+      "family": "weather",
+      "importance_mean": 12.58920677072062,
+      "importance_std": 1.6074392006762435
+    },
+    {
+      "horizon": 1,
+      "feature": "incidence_per_100k_roll_std_8",
+      "family": "lag",
+      "importance_mean": 7.534825596684176,
+      "importance_std": 1.5979407759403552
+    },
+    {
+      "horizon": 1,
+      "feature": "air_pressure",
+      "family": "weather",
+      "importance_mean": 6.560336493526778,
+      "importance_std": 0.6625602200219802
+    },
+    {
+      "horizon": 1,
+      "feature": "avg_week_temperature_lag_1",
+      "family": "weather",
+      "importance_mean": 6.062416521719351,
+      "importance_std": 0.7520576921017402
+    },
+    {
+      "horizon": 1,
+      "feature": "air_pressure_lag_2",
+      "family": "weather",
+      "importance_mean": 6.042160090929597,
+      "importance_std": 1.1846743924596586
+    },
+    {
+      "horizon": 1,
+      "feature": "max_week_temperature_lag_4",
+      "family": "weather",
+      "importance_mean": 5.281094834246962,
+      "importance_std": 1.226589158191333
+    },
+    {
+      "horizon": 1,
+      "feature": "cold_hours_below_minus_5",
+      "family": "other",
+      "importance_mean": 4.856929412178974,
+      "importance_std": 0.6191648122319904
+    },
+    {
+      "horizon": 1,
+      "feature": "min_week_temperature_lag_2",
+      "family": "weather",
+      "importance_mean": 4.607261670157465,
+      "importance_std": 1.2239015347123707
+    },
+    {
+      "horizon": 1,
+      "feature": "avg_week_temperature",
+      "family": "weather",
+      "importance_mean": 4.564290322314288,
+      "importance_std": 0.68939445050616
+    },
+    {
+      "horizon": 1,
+      "feature": "average_humidity",
+      "family": "weather",
+      "importance_mean": 4.462287376801288,
+      "importance_std": 0.9889066345155634
+    },
+    {
+      "horizon": 1,
+      "feature": "incidence_per_100k_lag_8",
+      "family": "lag",
+      "importance_mean": 4.279858538761279,
+      "importance_std": 0.7851188690406673
+    }
+  ],
+  "family_summary": [
+    {
+      "horizon": 1,
+      "family": "calendar",
+      "importance_mean": 472.3672410322434
+    },
+    {
+      "horizon": 1,
+      "family": "aggregate",
+      "importance_mean": 173.08892732932455
+    },
+    {
+      "horizon": 1,
+      "family": "weather",
+      "importance_mean": 123.9301884407099
+    },
+    {
+      "horizon": 1,
+      "family": "lag",
+      "importance_mean": 81.7539389300382
+    },
+    {
+      "horizon": 1,
+      "family": "other",
+      "importance_mean": 4.937837506485968
+    },
+    {
+      "horizon": 2,
+      "family": "calendar",
+      "importance_mean": 374.59953534831857
+    },
+    {
+      "horizon": 2,
+      "family": "weather",
+      "importance_mean": 176.84098503476164
+    },
+    {
+      "horizon": 2,
+      "family": "aggregate",
+      "importance_mean": 122.90409617651687
+    },
+    {
+      "horizon": 2,
+      "family": "lag",
+      "importance_mean": 90.76863392594049
+    },
+    {
+      "horizon": 2,
+      "family": "other",
+      "importance_mean": 2.904530159870049
+    },
+    {
+      "horizon": 4,
+      "family": "calendar",
+      "importance_mean": 435.1232967046804
+    },
+    {
+      "horizon": 4,
+      "family": "weather",
+      "importance_mean": 150.80382409318355
+    },
+    {
+      "horizon": 4,
+      "family": "lag",
+      "importance_mean": 37.62014361906847
+    },
+    {
+      "horizon": 4,
+      "family": "aggregate",
+      "importance_mean": 35.41811395346388
+    },
+    {
+      "horizon": 4,
+      "family": "other",
+      "importance_mean": 5.628109932201075
+    },
+    {
+      "horizon": 8,
+      "family": "calendar",
+      "importance_mean": 443.650277642264
+    },
+    {
+      "horizon": 8,
+      "family": "weather",
+      "importance_mean": 145.92748475798123
+    },
+    {
+      "horizon": 8,
+      "family": "lag",
+      "importance_mean": 73.7746216966428
+    },
+    {
+      "horizon": 8,
+      "family": "aggregate",
+      "importance_mean": 33.908997102769064
+    },
+    {
+      "horizon": 8,
+      "family": "other",
+      "importance_mean": 8.853150058024646
+    }
+  ],
+  "target_column": "incidence_per_100k"
+}

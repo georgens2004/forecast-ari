@@ -1,0 +1,67 @@
+{
+  "experiment_id": "global_ridge_lag_calendar_ari_total",
+  "dataset": {
+    "path": "data/final/epi_weekly_canonical_long.csv",
+    "target_column": "incidence_per_100k",
+    "syndrome": "ARI",
+    "age_groups": [
+      "total"
+    ]
+  },
+  "task": {
+    "mode": "forecast",
+    "horizons": [
+      1,
+      2,
+      4,
+      8
+    ]
+  },
+  "split": {
+    "train_end": "2018-12-31",
+    "eval_start": "2019-01-01",
+    "eval_end": "2019-12-31"
+  },
+  "features": {
+    "lag": {
+      "enabled": true,
+      "lags": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        26,
+        52
+      ],
+      "rolling_windows": [
+        4,
+        8
+      ],
+      "include_growth": true
+    },
+    "calendar": {
+      "enabled": true
+    },
+    "aggregate": {
+      "enabled": true
+    }
+  },
+  "model": {
+    "name": "ridge",
+    "alpha": 1.0
+  },
+  "documentation": {
+    "title": "Global Ridge Forecast With Lag And Calendar Features",
+    "research_question": "Does a pooled linear model beat persistence once lag and seasonal context are added?",
+    "hypothesis": "A global ridge model should improve medium-horizon stability over the naive baseline.",
+    "model_description": "Direct horizon-specific ridge regressions trained on pooled series with lag, rolling, calendar, and aggregate features.",
+    "metrics": [
+      "mae",
+      "rmse",
+      "bias"
+    ]
+  },
+  "config_path": "/home/user/projects/forecast-ari/code/configs/experiments/global_ridge_lag_calendar.json"
+}

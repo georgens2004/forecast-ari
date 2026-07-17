@@ -1,0 +1,1008 @@
+{
+  "summary_csv": "/home/user/projects/forecast-ari/code/research/experiments/stage3_age_group_summary.csv",
+  "best_models_csv": "/home/user/projects/forecast-ari/code/research/experiments/stage3_age_group_best_models.csv",
+  "rows": [
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 231.33650758859642,
+      "rmse": 367.76660443605516,
+      "bias": 18.01765526541384
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "lightgbm",
+      "experiment_id": "federal_epi_lightgbm_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 267.0316162568555,
+      "rmse": 396.1813865356549,
+      "bias": 45.0316510301469
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "hist_gbrt",
+      "experiment_id": "federal_epi_hist_gbrt_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 269.1827182324961,
+      "rmse": 395.96697346756474,
+      "bias": 48.939714134683065
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "catboost",
+      "experiment_id": "federal_epi_catboost_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 272.1210537386759,
+      "rmse": 400.92843679902415,
+      "bias": 46.323174977506994
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "random_forest",
+      "experiment_id": "federal_epi_random_forest_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 277.53129559677814,
+      "rmse": 409.7729095556795,
+      "bias": 78.89317991667012
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "sarimax",
+      "experiment_id": "federal_epi_sarimax_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 287.62883562803404,
+      "rmse": 454.408253346521,
+      "bias": -25.65336984660611
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "gam",
+      "experiment_id": "federal_epi_gam_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 317.79506129024367,
+      "rmse": 519.8986155901583,
+      "bias": 27.20141885357009
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "tide",
+      "experiment_id": "federal_epi_tide_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 521.35957732047,
+      "rmse": 687.6629471731258,
+      "bias": -265.39018415502574
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "dlinear",
+      "experiment_id": "federal_epi_dlinear_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 530.137762296589,
+      "rmse": 696.4608307166609,
+      "bias": -8.520554158862192
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 32.2182553451873,
+      "rmse": 53.21596673390152,
+      "bias": -2.547591388724875
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "lightgbm",
+      "experiment_id": "federal_epi_lightgbm_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 32.39483084628505,
+      "rmse": 51.48141516770137,
+      "bias": 0.7689168579092899
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "hist_gbrt",
+      "experiment_id": "federal_epi_hist_gbrt_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 32.547511037616445,
+      "rmse": 51.287982619755,
+      "bias": 2.547218641107151
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "catboost",
+      "experiment_id": "federal_epi_catboost_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 32.60370260789861,
+      "rmse": 52.761262467673404,
+      "bias": -0.09527703336150468
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "random_forest",
+      "experiment_id": "federal_epi_random_forest_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 34.327089767062574,
+      "rmse": 55.14462003818591,
+      "bias": 4.026218684560525
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "gam",
+      "experiment_id": "federal_epi_gam_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 43.774354308695656,
+      "rmse": 71.22269509856613,
+      "bias": -2.6293312371865905
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "sarimax",
+      "experiment_id": "federal_epi_sarimax_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 48.02298520173555,
+      "rmse": 78.63985260965104,
+      "bias": -16.934703814905575
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "tide",
+      "experiment_id": "federal_epi_tide_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 62.9947859466277,
+      "rmse": 89.29261747667371,
+      "bias": -28.97996536208534
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "dlinear",
+      "experiment_id": "federal_epi_dlinear_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 63.235877545906575,
+      "rmse": 88.86014984553232,
+      "bias": 1.5548039332993049
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 319.8535387659433,
+      "rmse": 515.8412793925401,
+      "bias": -25.930341555236165
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "catboost",
+      "experiment_id": "federal_epi_catboost_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 350.51561276303255,
+      "rmse": 547.7683417928292,
+      "bias": -12.825653313086256
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "hist_gbrt",
+      "experiment_id": "federal_epi_hist_gbrt_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 359.81691479067246,
+      "rmse": 542.5355033938425,
+      "bias": 14.306704652096927
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "lightgbm",
+      "experiment_id": "federal_epi_lightgbm_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 361.22674966620366,
+      "rmse": 548.510661196555,
+      "bias": 0.7540223948279178
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "random_forest",
+      "experiment_id": "federal_epi_random_forest_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 372.14604942246217,
+      "rmse": 546.217317404246,
+      "bias": 87.50724134535695
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "sarimax",
+      "experiment_id": "federal_epi_sarimax_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 404.95384479834615,
+      "rmse": 642.7644883683481,
+      "bias": -152.79687349472997
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "gam",
+      "experiment_id": "federal_epi_gam_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 417.47574871131303,
+      "rmse": 698.4248750942045,
+      "bias": -6.333537255166862
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "tide",
+      "experiment_id": "federal_epi_tide_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 595.4011877315018,
+      "rmse": 833.1272158577214,
+      "bias": -67.9616930559538
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "dlinear",
+      "experiment_id": "federal_epi_dlinear_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 657.8055089356894,
+      "rmse": 873.9402426872421,
+      "bias": 121.88259645123094
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 152.52852096776192,
+      "rmse": 254.43077143526477,
+      "bias": -24.831026689358925
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "random_forest",
+      "experiment_id": "federal_epi_random_forest_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 169.42300173911448,
+      "rmse": 264.955349228402,
+      "bias": 20.98630414810319
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "hist_gbrt",
+      "experiment_id": "federal_epi_hist_gbrt_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 176.15259185539674,
+      "rmse": 275.55554948547,
+      "bias": 7.618503438741278
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "lightgbm",
+      "experiment_id": "federal_epi_lightgbm_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 177.57129172323835,
+      "rmse": 278.0729138020484,
+      "bias": 4.817288587775451
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "catboost",
+      "experiment_id": "federal_epi_catboost_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 177.88265856748092,
+      "rmse": 280.0734088619607,
+      "bias": 2.223988328122224
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "sarimax",
+      "experiment_id": "federal_epi_sarimax_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 213.44899993666323,
+      "rmse": 354.8875344441041,
+      "bias": -122.94408982747653
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "gam",
+      "experiment_id": "federal_epi_gam_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 251.59863171226354,
+      "rmse": 405.70525659801706,
+      "bias": 17.530042526893066
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "tide",
+      "experiment_id": "federal_epi_tide_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 289.01367645310535,
+      "rmse": 428.23388420920156,
+      "bias": -28.47548943353713
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "dlinear",
+      "experiment_id": "federal_epi_dlinear_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 392.1901139786424,
+      "rmse": 522.7390769495958,
+      "bias": 27.32414105954619
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_total_w40split",
+      "rows": 1512,
+      "mae": 56.763802826549,
+      "rmse": 96.00324844136193,
+      "bias": -7.04475205808405
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "catboost",
+      "experiment_id": "federal_epi_catboost_total_w40split",
+      "rows": 1512,
+      "mae": 61.49654953204614,
+      "rmse": 99.17748114794486,
+      "bias": -3.39575553774908
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "lightgbm",
+      "experiment_id": "federal_epi_lightgbm_total_w40split",
+      "rows": 1512,
+      "mae": 61.84722471746727,
+      "rmse": 98.76115285019843,
+      "bias": 0.16244710578426805
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "hist_gbrt",
+      "experiment_id": "federal_epi_hist_gbrt_total_w40split",
+      "rows": 1512,
+      "mae": 62.733631351464574,
+      "rmse": 98.88991033627917,
+      "bias": 0.7070576376669342
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "random_forest",
+      "experiment_id": "federal_epi_random_forest_total_w40split",
+      "rows": 1512,
+      "mae": 63.495852178014154,
+      "rmse": 99.56066902269484,
+      "bias": 7.743668758220891
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "gam",
+      "experiment_id": "federal_epi_gam_total_w40split",
+      "rows": 1512,
+      "mae": 81.27351541379728,
+      "rmse": 137.95736685398177,
+      "bias": -2.0199111598227395
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "sarimax",
+      "experiment_id": "federal_epi_sarimax_total_w40split",
+      "rows": 1512,
+      "mae": 82.21579856846971,
+      "rmse": 134.22290872370255,
+      "bias": -32.6340608430463
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "tide",
+      "experiment_id": "federal_epi_tide_total_w40split",
+      "rows": 1512,
+      "mae": 108.45765170982948,
+      "rmse": 159.11161842297645,
+      "bias": -16.616741565082034
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "dlinear",
+      "experiment_id": "federal_epi_dlinear_total_w40split",
+      "rows": 1512,
+      "mae": 142.77216253445917,
+      "rmse": 185.0698054329561,
+      "bias": 14.00415847297613
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "sarimax",
+      "experiment_id": "global_epi_sarimax_age_0_2_w40split",
+      "rows": 189,
+      "mae": 132.4838462406842,
+      "rmse": 194.5896568872255,
+      "bias": -1.5304495401575238
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_age_0_2_w40split",
+      "rows": 189,
+      "mae": 156.49686317411312,
+      "rmse": 217.60598344049038,
+      "bias": 90.10017580397505
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "hist_gbrt",
+      "experiment_id": "global_epi_hist_gbrt_age_0_2_w40split",
+      "rows": 189,
+      "mae": 216.37455011427195,
+      "rmse": 283.7390359771744,
+      "bias": 151.2887543611584
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "lightgbm",
+      "experiment_id": "global_epi_lightgbm_age_0_2_w40split",
+      "rows": 189,
+      "mae": 219.68136964418824,
+      "rmse": 282.96090623998845,
+      "bias": 152.02557504206342
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "catboost",
+      "experiment_id": "global_epi_catboost_age_0_2_w40split",
+      "rows": 189,
+      "mae": 222.20894702552647,
+      "rmse": 291.0951562809594,
+      "bias": 157.09606115182794
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "random_forest",
+      "experiment_id": "global_epi_random_forest_age_0_2_w40split",
+      "rows": 189,
+      "mae": 295.6327702887615,
+      "rmse": 372.1934730400138,
+      "bias": 241.7920739541335
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "gam",
+      "experiment_id": "global_epi_gam_age_0_2_w40split",
+      "rows": 189,
+      "mae": 340.08818329664854,
+      "rmse": 432.2071500013456,
+      "bias": -1.374553514016596
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "tide",
+      "experiment_id": "global_epi_tide_age_0_2_w40split",
+      "rows": 189,
+      "mae": 355.1045557252505,
+      "rmse": 475.21034510152504,
+      "bias": -78.95811023353437
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "dlinear",
+      "experiment_id": "global_epi_dlinear_age_0_2_w40split",
+      "rows": 189,
+      "mae": 621.4458334159518,
+      "rmse": 716.3456937576605,
+      "bias": 244.4149101606042
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "random_forest",
+      "experiment_id": "global_epi_random_forest_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 25.394971124139214,
+      "rmse": 37.21761752554715,
+      "bias": 2.317943268393052
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 26.057427819642058,
+      "rmse": 40.31573331667622,
+      "bias": -1.0136250324317397
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "hist_gbrt",
+      "experiment_id": "global_epi_hist_gbrt_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 29.237108220699724,
+      "rmse": 41.70176742254711,
+      "bias": 5.874313481242814
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "lightgbm",
+      "experiment_id": "global_epi_lightgbm_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 29.286675403744862,
+      "rmse": 40.34201744821843,
+      "bias": 9.40445460200096
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "catboost",
+      "experiment_id": "global_epi_catboost_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 30.492241169340705,
+      "rmse": 44.718991363523095,
+      "bias": 4.31611239843027
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "sarimax",
+      "experiment_id": "global_epi_sarimax_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 41.1830177233025,
+      "rmse": 62.65078161872657,
+      "bias": -13.536812133939739
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "gam",
+      "experiment_id": "global_epi_gam_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 46.87982990301802,
+      "rmse": 62.97965200866779,
+      "bias": 9.996415753134023
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "tide",
+      "experiment_id": "global_epi_tide_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 61.74197078903435,
+      "rmse": 86.69244923454012,
+      "bias": -11.17787391390853
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "dlinear",
+      "experiment_id": "global_epi_dlinear_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 71.116801005883,
+      "rmse": 91.91414283904433,
+      "bias": -6.771803366148682
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_age_3_6_w40split",
+      "rows": 189,
+      "mae": 271.93513514751015,
+      "rmse": 414.53579968325124,
+      "bias": 66.00742719684938
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "sarimax",
+      "experiment_id": "global_epi_sarimax_age_3_6_w40split",
+      "rows": 189,
+      "mae": 335.64481026135695,
+      "rmse": 493.0388434468931,
+      "bias": -138.02692277835982
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "hist_gbrt",
+      "experiment_id": "global_epi_hist_gbrt_age_3_6_w40split",
+      "rows": 189,
+      "mae": 343.1211541692541,
+      "rmse": 492.2244372378836,
+      "bias": 117.07750954848864
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "lightgbm",
+      "experiment_id": "global_epi_lightgbm_age_3_6_w40split",
+      "rows": 189,
+      "mae": 351.3793246774665,
+      "rmse": 501.4590678410902,
+      "bias": 106.68817325812013
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "catboost",
+      "experiment_id": "global_epi_catboost_age_3_6_w40split",
+      "rows": 189,
+      "mae": 355.2761929169355,
+      "rmse": 504.70414107125754,
+      "bias": 154.65127157564297
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "random_forest",
+      "experiment_id": "global_epi_random_forest_age_3_6_w40split",
+      "rows": 189,
+      "mae": 426.7762823456747,
+      "rmse": 555.800044956613,
+      "bias": 302.44566192775125
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "gam",
+      "experiment_id": "global_epi_gam_age_3_6_w40split",
+      "rows": 189,
+      "mae": 539.573733842813,
+      "rmse": 733.7650787830903,
+      "bias": -39.00170235203841
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "tide",
+      "experiment_id": "global_epi_tide_age_3_6_w40split",
+      "rows": 189,
+      "mae": 579.1213614761684,
+      "rmse": 757.3734351180058,
+      "bias": -37.82995895506466
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "dlinear",
+      "experiment_id": "global_epi_dlinear_age_3_6_w40split",
+      "rows": 189,
+      "mae": 833.1821384380563,
+      "rmse": 990.9009000900639,
+      "bias": 173.46183301128787
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_age_7_14_w40split",
+      "rows": 189,
+      "mae": 114.197804908433,
+      "rmse": 164.54449627632405,
+      "bias": 22.36552887988904
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "random_forest",
+      "experiment_id": "global_epi_random_forest_age_7_14_w40split",
+      "rows": 189,
+      "mae": 152.07256338567603,
+      "rmse": 203.45166270060366,
+      "bias": 97.73961219113791
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "catboost",
+      "experiment_id": "global_epi_catboost_age_7_14_w40split",
+      "rows": 189,
+      "mae": 152.89756404446953,
+      "rmse": 214.80744554648305,
+      "bias": 54.008685961175715
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "hist_gbrt",
+      "experiment_id": "global_epi_hist_gbrt_age_7_14_w40split",
+      "rows": 189,
+      "mae": 159.20652105212702,
+      "rmse": 221.5722976913143,
+      "bias": 78.53376656310685
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "sarimax",
+      "experiment_id": "global_epi_sarimax_age_7_14_w40split",
+      "rows": 189,
+      "mae": 160.3449746545973,
+      "rmse": 240.8469955251711,
+      "bias": -90.08592263686805
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "lightgbm",
+      "experiment_id": "global_epi_lightgbm_age_7_14_w40split",
+      "rows": 189,
+      "mae": 162.96273265731224,
+      "rmse": 222.36410487477704,
+      "bias": 71.55673658974281
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "gam",
+      "experiment_id": "global_epi_gam_age_7_14_w40split",
+      "rows": 189,
+      "mae": 226.8585953505357,
+      "rmse": 288.97642370860177,
+      "bias": 2.7731764368692904
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "tide",
+      "experiment_id": "global_epi_tide_age_7_14_w40split",
+      "rows": 189,
+      "mae": 329.4141023399652,
+      "rmse": 454.2419448018389,
+      "bias": -97.5894591075154
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "dlinear",
+      "experiment_id": "global_epi_dlinear_age_7_14_w40split",
+      "rows": 189,
+      "mae": 488.76169435617624,
+      "rmse": 566.3018829046724,
+      "bias": 75.9794140002333
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_total_w40split",
+      "rows": 189,
+      "mae": 41.11072286767596,
+      "rmse": 63.13106329542556,
+      "bias": 5.964080472307954
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "hist_gbrt",
+      "experiment_id": "global_epi_hist_gbrt_total_w40split",
+      "rows": 189,
+      "mae": 51.238628004795956,
+      "rmse": 68.01373461335649,
+      "bias": 19.72125998996511
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "lightgbm",
+      "experiment_id": "global_epi_lightgbm_total_w40split",
+      "rows": 189,
+      "mae": 52.175996973453536,
+      "rmse": 69.08866380728503,
+      "bias": 19.713873108577424
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "random_forest",
+      "experiment_id": "global_epi_random_forest_total_w40split",
+      "rows": 189,
+      "mae": 53.92176565891125,
+      "rmse": 76.40802712043147,
+      "bias": 22.645097348226436
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "catboost",
+      "experiment_id": "global_epi_catboost_total_w40split",
+      "rows": 189,
+      "mae": 54.5608247275473,
+      "rmse": 77.95267025588255,
+      "bias": 18.09155842005736
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "sarimax",
+      "experiment_id": "global_epi_sarimax_total_w40split",
+      "rows": 189,
+      "mae": 68.22585631009878,
+      "rmse": 101.91357912836783,
+      "bias": -26.44436839775729
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "gam",
+      "experiment_id": "global_epi_gam_total_w40split",
+      "rows": 189,
+      "mae": 73.60259015850045,
+      "rmse": 100.65676932426902,
+      "bias": 0.73295231406016
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "tide",
+      "experiment_id": "global_epi_tide_total_w40split",
+      "rows": 189,
+      "mae": 120.26217580706533,
+      "rmse": 162.46849496356805,
+      "bias": -15.792655602523203
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "dlinear",
+      "experiment_id": "global_epi_dlinear_total_w40split",
+      "rows": 189,
+      "mae": 169.786812248076,
+      "rmse": 200.0228301798451,
+      "bias": 17.93095218233336
+    }
+  ],
+  "best_rows": [
+    {
+      "group": "federal_epi",
+      "age_group": "0-2",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_0_2_w40split",
+      "rows": 1512,
+      "mae": 231.33650758859642,
+      "rmse": 367.76660443605516,
+      "bias": 18.01765526541384
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "15+",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_15_plus_w40split",
+      "rows": 1512,
+      "mae": 32.2182553451873,
+      "rmse": 53.21596673390152,
+      "bias": -2.547591388724875
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "3-6",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_3_6_w40split",
+      "rows": 1512,
+      "mae": 319.8535387659433,
+      "rmse": 515.8412793925401,
+      "bias": -25.930341555236165
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "7-14",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_age_7_14_w40split",
+      "rows": 1512,
+      "mae": 152.52852096776192,
+      "rmse": 254.43077143526477,
+      "bias": -24.831026689358925
+    },
+    {
+      "group": "federal_epi",
+      "age_group": "total",
+      "model": "adaptive_ensemble",
+      "experiment_id": "federal_epi_adaptive_ensemble_total_w40split",
+      "rows": 1512,
+      "mae": 56.763802826549,
+      "rmse": 96.00324844136193,
+      "bias": -7.04475205808405
+    },
+    {
+      "group": "global_epi",
+      "age_group": "0-2",
+      "model": "sarimax",
+      "experiment_id": "global_epi_sarimax_age_0_2_w40split",
+      "rows": 189,
+      "mae": 132.4838462406842,
+      "rmse": 194.5896568872255,
+      "bias": -1.5304495401575238
+    },
+    {
+      "group": "global_epi",
+      "age_group": "15+",
+      "model": "random_forest",
+      "experiment_id": "global_epi_random_forest_age_15_plus_w40split",
+      "rows": 189,
+      "mae": 25.394971124139214,
+      "rmse": 37.21761752554715,
+      "bias": 2.317943268393052
+    },
+    {
+      "group": "global_epi",
+      "age_group": "3-6",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_age_3_6_w40split",
+      "rows": 189,
+      "mae": 271.93513514751015,
+      "rmse": 414.53579968325124,
+      "bias": 66.00742719684938
+    },
+    {
+      "group": "global_epi",
+      "age_group": "7-14",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_age_7_14_w40split",
+      "rows": 189,
+      "mae": 114.197804908433,
+      "rmse": 164.54449627632405,
+      "bias": 22.36552887988904
+    },
+    {
+      "group": "global_epi",
+      "age_group": "total",
+      "model": "adaptive_ensemble",
+      "experiment_id": "global_epi_adaptive_ensemble_total_w40split",
+      "rows": 189,
+      "mae": 41.11072286767596,
+      "rmse": 63.13106329542556,
+      "bias": 5.964080472307954
+    }
+  ]
+}
